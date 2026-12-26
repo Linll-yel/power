@@ -1,26 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="446" viewBox="0 0 1000 446" role="img" aria-label="Boost 升压电路，输入经电感和 D1 通向输出，下管 QL 控制 SW 节点">
-<title>Boost 升压电路，输入经电感和 D1 通向输出，下管 QL 控制 SW 节点</title>
-<rect width="1000" height="446" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="536" viewBox="0 0 1000 536" role="img" aria-label="双 MOS 同步 Boost 升压电路，QL 储能，QH 同步整流，体二极管方向从 SW 到 Vout">
+<title>双 MOS 同步 Boost 升压电路，QL 储能，QH 同步整流，体二极管方向从 SW 到 Vout</title>
+<rect width="1000" height="536" fill="white"/>
 <g fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
-<path d="M70 120H410V350H885V120H410 M700 120V350" stroke="#15314b" stroke-width="3.4" fill="none"/>
-<path d="M410 120H930" stroke="#00796b" stroke-width="3.4" fill="none"/>
-<path d="M70 120H410" stroke="#00796b" stroke-width="3.4" fill="none"/>
-<circle cx="70" cy="120" r="6.5" fill="white" stroke="#215cbb" stroke-width="3.5"/>
-<text x="70" y="96.4" font-size="24" font-weight="600" fill="#215cbb" text-anchor="middle">Vin</text>
-<text x="70" y="165.7" font-size="22" font-weight="600" fill="#51667b" text-anchor="middle">12 V</text>
-<rect x="169" y="115" width="118" height="10" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
-<path d="M168 120a15 18 0 0 1 30 0a15 18 0 0 1 30 0a15 18 0 0 1 30 0a15 18 0 0 1 30 0" stroke="#15314b" stroke-width="3.8" fill="none"/>
-<text x="228" y="165.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="middle">L   68 µH</text>
-<path d="M182 65H266" stroke="#00796b" stroke-width="3" fill="none"/>
-<path d="M274 65l-14 -6v12Z" stroke="#00796b" stroke-width="1.5" fill="#00796b"/>
-<text x="228" y="42.7" font-size="22" font-weight="600" fill="#00796b" text-anchor="middle">iL</text>
-<circle cx="410" cy="120" r="7" fill="#b45309"/>
-<text x="428" y="103.4" font-size="24" font-weight="600" fill="#b45309" text-anchor="start">SW</text>
-<rect x="536" y="116" width="34" height="8" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
-<path d="M536 100v40l34 -20Z" stroke="#15314b" stroke-width="3" fill="#15314b"/>
-<path d="M570 99v42" stroke="#15314b" stroke-width="4" fill="none"/>
-<text x="553" y="80.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="middle">D1</text>
-<g transform="translate(410 235)">
+<path d="M438 60V448H880V60H438 M680 60V448" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<path d="M62 254H438 M438 60H937" stroke="#00796b" stroke-width="3.4" fill="none"/>
+<circle cx="62" cy="254" r="6.5" fill="white" stroke="#00796b" stroke-width="3.5"/>
+<text x="62" y="230.4" font-size="24" font-weight="600" fill="#00796b" text-anchor="middle">Vin</text>
+<text x="62" y="303.1" font-size="23" font-weight="600" fill="#51667b" text-anchor="middle">12 V</text>
+<rect x="162" y="249" width="118" height="10" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M161 254a15 18 0 0 1 30 0a15 18 0 0 1 30 0a15 18 0 0 1 30 0a15 18 0 0 1 30 0" stroke="#15314b" stroke-width="3.8" fill="none"/>
+<text x="221" y="304.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="middle">L   68 µH</text>
+<path d="M171 206H263" stroke="#00796b" stroke-width="3" fill="none"/>
+<path d="M271 206l-14 -6v12Z" stroke="#00796b" stroke-width="1.5" fill="#00796b"/>
+<text x="221" y="183.7" font-size="22" font-weight="600" fill="#00796b" text-anchor="middle">iL</text>
+<circle cx="438" cy="254" r="7" fill="#b45309"/>
+<text x="456" y="237.4" font-size="24" font-weight="600" fill="#b45309" text-anchor="start">SW</text>
+<g transform="translate(438 155)">
 <rect x="-5" y="-46" width="10" height="92" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
 <path d="M0 -58V-24H-24 M0 58V24H-24 M0 24V0H-24 M-24 -32v16 M-24 -8v16 M-24 16v16 M-34 -24v48 M-34 0H-70" stroke="#15314b" stroke-width="3.4" fill="none"/>
 <path d="M-21 0l12 -5v10Z" stroke="#15314b" stroke-width="1.6" fill="#15314b"/>
@@ -31,21 +26,35 @@
 <circle cx="0" cy="45" r="4" fill="#15314b"/>
 <circle cx="0" cy="24" r="4" fill="#15314b"/>
 </g>
-<circle cx="340" cy="235" r="6.5" fill="white" stroke="#215cbb" stroke-width="3.5"/>
-<text x="321" y="243.8" font-size="25" font-weight="600" fill="#215cbb" text-anchor="end">QL</text>
-<rect x="693" y="227" width="14" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
-<path d="M675 227h50m-50 16h50" stroke="#15314b" stroke-width="4" fill="none"/>
-<text x="658" y="243.4" font-size="24" font-weight="600" fill="#15314b" text-anchor="end">Cout</text>
-<rect x="872" y="195" width="26" height="80" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
-<text x="919" y="243.4" font-size="24" font-weight="600" fill="#15314b" text-anchor="start">负载</text>
-<circle cx="700" cy="120" r="6" fill="#00796b"/>
-<circle cx="885" cy="120" r="6" fill="#00796b"/>
-<circle cx="700" cy="350" r="6" fill="#15314b"/>
-<path d="M700 350v15m-21 0h42m-35 8h28m-21 8h14" stroke="#51667b" stroke-width="3" fill="none"/>
-<text x="700" y="412.7" font-size="22" font-weight="600" fill="#51667b" text-anchor="middle">GND</text>
-<circle cx="700" cy="350" r="6" fill="#15314b"/>
-<circle cx="930" cy="120" r="6.5" fill="white" stroke="#215cbb" stroke-width="3.5"/>
-<text x="930" y="96.4" font-size="24" font-weight="600" fill="#215cbb" text-anchor="middle">Vout</text>
-<text x="930" y="165.7" font-size="22" font-weight="600" fill="#51667b" text-anchor="middle">24 V</text>
+<circle cx="368" cy="155" r="6.5" fill="white" stroke="#215cbb" stroke-width="3.5"/>
+<text x="349" y="163.8" font-size="25" font-weight="600" fill="#215cbb" text-anchor="end">QH</text>
+<g transform="translate(438 351)">
+<rect x="-5" y="-46" width="10" height="92" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M0 -58V-24H-24 M0 58V24H-24 M0 24V0H-24 M-24 -32v16 M-24 -8v16 M-24 16v16 M-34 -24v48 M-34 0H-70" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<path d="M-21 0l12 -5v10Z" stroke="#15314b" stroke-width="1.6" fill="#15314b"/>
+<path d="M0 -45H30V-12 M30 12V45H0" stroke="#15314b" stroke-width="2.9" fill="none"/>
+<path d="M30 -12l-12 24h24Z" stroke="#15314b" stroke-width="2" fill="#15314b"/>
+<path d="M17 -12H43" stroke="#15314b" stroke-width="3.5" fill="none"/>
+<circle cx="0" cy="-45" r="4" fill="#15314b"/>
+<circle cx="0" cy="45" r="4" fill="#15314b"/>
+<circle cx="0" cy="24" r="4" fill="#15314b"/>
+</g>
+<circle cx="368" cy="351" r="6.5" fill="white" stroke="#215cbb" stroke-width="3.5"/>
+<text x="349" y="359.8" font-size="25" font-weight="600" fill="#215cbb" text-anchor="end">QL</text>
+<text x="348" y="125.3" font-size="21" font-weight="600" fill="#51667b" text-anchor="end">同步整流管</text>
+<text x="348" y="397.4" font-size="21" font-weight="600" fill="#51667b" text-anchor="end">主开关管</text>
+<rect x="673" y="246" width="14" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M655 246h50m-50 16h50" stroke="#15314b" stroke-width="4" fill="none"/>
+<text x="641" y="262.4" font-size="24" font-weight="600" fill="#15314b" text-anchor="end">Cout</text>
+<rect x="867" y="214" width="26" height="80" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
+<text x="913" y="262.4" font-size="24" font-weight="600" fill="#15314b" text-anchor="start">负载</text>
+<circle cx="680" cy="60" r="6" fill="#00796b"/>
+<circle cx="880" cy="60" r="6" fill="#00796b"/>
+<path d="M680 448v15m-21 0h42m-35 8h28m-21 8h14" stroke="#51667b" stroke-width="3" fill="none"/>
+<text x="680" y="510.7" font-size="22" font-weight="600" fill="#51667b" text-anchor="middle">GND</text>
+<circle cx="680" cy="448" r="6" fill="#15314b"/>
+<circle cx="937" cy="60" r="6.5" fill="white" stroke="#00796b" stroke-width="3.5"/>
+<text x="937" y="36.4" font-size="24" font-weight="600" fill="#00796b" text-anchor="middle">Vout</text>
+<text x="937" y="109.0" font-size="23" font-weight="600" fill="#51667b" text-anchor="middle">24 V</text>
 </g>
 </svg>

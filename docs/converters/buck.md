@@ -1,6 +1,6 @@
 # 01 · Buck 降压
 
-[返回分类目录](../../README.md)　·　下一章 [02 · Boost 升压](../../docs/converters/boost.md)
+[返回分类目录](../../README.md)　·　下一章 [02 · 同步 Boost 升压](../../docs/converters/boost.md)
 
 **Buck 用开关调节电感两端的平均电压。** 上管导通时电感电流上升，关断时电感继续向负载送电。输出电容吸收电感电流与负载电流之差。
 
@@ -56,4 +56,4 @@ R下 = R上 / (V目标/0.596 − 1)
 
 ---
 
-[返回分类目录](../../README.md)　·　下一章 [02 · Boost 升压](../../docs/converters/boost.md)
+[返回分类目录](../../README.md)　·　下一章 [02 · 同步 Boost 升压](../../docs/converters/boost.md)

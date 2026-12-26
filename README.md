@@ -9,7 +9,7 @@
 | 分类 | 章节 | 读完可以做什么 |
 | --- | --- | --- |
 | 功率变换 | [01 · Buck 降压](docs/converters/buck.md) | 用伏秒平衡计算占空比和纹波，核对图中 TPS54202 的 R10、R11、R12 |
-| 功率变换 | [02 · Boost 升压](docs/converters/boost.md) | 从输出功率反推开关峰值电流，计算反馈电阻，理解关机后仍有输出的原因 |
+| 功率变换 | [02 · 同步 Boost 升压](docs/converters/boost.md) | 看懂双 MOS 的储能、同步整流和死区，估算峰值电流与反馈电阻 |
 | 功率变换 | [03 · 双向 DC-DC](docs/converters/bidirectional.md) | 在同一个半桥上分析降压与回馈，确定电流正负、控制方向和换向条件 |
 | 模拟采样 | [04 · 直流电压采样](docs/sensing/voltage.md) | 按最高母线电压选择分压电阻，核算容差、功耗和 RC 响应 |
 | 模拟采样 | [05 · 直流电流采样](docs/sensing/current.md) | 选择分流电阻和放大倍数，用零点和已知电流标定双向读数 |

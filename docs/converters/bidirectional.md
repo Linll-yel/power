@@ -1,6 +1,6 @@
 # 03 · 双向 DC-DC
 
-[返回分类目录](../../README.md)　·　上一章 [02 · Boost 升压](../../docs/converters/boost.md)　·　下一章 [04 · 直流电压采样](../../docs/sensing/voltage.md)
+[返回分类目录](../../README.md)　·　上一章 [02 · 同步 Boost 升压](../../docs/converters/boost.md)　·　下一章 [04 · 直流电压采样](../../docs/sensing/voltage.md)
 
 这里讨论**非隔离、共地、高压端始终高于低压端**的两开关半桥。若两端电压范围相互重叠且都需要升降压，应另行考虑四开关非反相 Buck-Boost 等拓扑。需要电气隔离时，需选择带隔离变压器的方案。
 
@@ -15,7 +15,7 @@
 | Buck，iL > 0 | VH → QH → L → Rs → VL，正电流增加 | GND → QL → L → Rs → VL，正电流减小 |
 | Boost，iL < 0 | VL → Rs → L → QH → VH，负电流向零靠近 | VL → Rs → L → QL → GND，负电流绝对值增加 |
 
-在 Boost 模式下，QH 取代了普通 Boost 的整流二极管。死区内由哪只体二极管续流取决于电流方向。检测到电流过零后若继续强制同步，电流可以反向。
+本图的 Boost 模式与[上一章的双 MOS 同步升压](boost.md)使用相同的半桥接法。QL 负责储能，QH 负责同步整流。上一章把低压端流向 SW 定为正，本章统一以 SW 流向低压端为正，所以同样的升压工况在这里记为负电流。死区内由哪只体二极管续流取决于电流方向。检测到电流过零后若继续强制同步，电流可以反向。
 
 ## 为什么两个方向的占空比都可能是 50%
 
@@ -55,4 +55,4 @@ D_Boost = 1 − dH          （以下管为主开关）
 
 ---
 
-[返回分类目录](../../README.md)　·　上一章 [02 · Boost 升压](../../docs/converters/boost.md)　·　下一章 [04 · 直流电压采样](../../docs/sensing/voltage.md)
+[返回分类目录](../../README.md)　·　上一章 [02 · 同步 Boost 升压](../../docs/converters/boost.md)　·　下一章 [04 · 直流电压采样](../../docs/sensing/voltage.md)
