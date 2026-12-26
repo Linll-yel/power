@@ -16,6 +16,12 @@
 | 栅极驱动 | [06 · 半桥 MOSFET 驱动](docs/driver/half-bridge.md) | 估算栅极电阻、下拉和自举电容，检查死区与误导通 |
 | 单片机 | [07 · STM32G474 ADC](docs/mcu/stm32g474-adc.md) | 配置 CubeMX、TIM1 触发和 DMA，按 HAL 示例把两路数据还原为 A 和 V |
 
+## 嘉立创主电路原图节选
+
+[BUCK](schematics/main/buck.svg)　·　[同步 Boost](schematics/main/boost.svg)　·　[双向 DC-DC](schematics/main/bidirectional.svg)　·　[半桥驱动](schematics/main/half-bridge.svg)
+
+各章开头按工程位号读图。图纸仅选取主电路，调整了配色和部分标注位置。三个变换器的 L1 均标为 **470 µH**。下面的 68 µH、100 kHz 和 G474 配置用于教学，不能据此推定板上工作参数。
+
 ## 用一组数据串起来
 
 **教学算例**采用共地的 24 V 高压端和 12 V 低压端，功率 60 W，开关频率 100 kHz，电感 68 µH。电流从半桥经电感流向低压端记为正。ADC 按 12 位、参考电压 3.300 V 计算。以下是理想稳态下的预期读数，方便逐级排查。

@@ -2,6 +2,24 @@
 
 [返回分类目录](../../README.md)　·　上一章 [01 · Buck 降压](../../docs/converters/buck.md)　·　下一章 [03 · 双向 DC-DC](../../docs/converters/bidirectional.md)
 
+## 嘉立创主电路 · boost
+
+[![boost 主电路，VIN 经过 L1 到 VS，下管 Q2 储能、上管 Q3 同步整流](../../schematics/main/boost.svg)](../../schematics/main/boost.svg)
+
+**先找电感的位置。** 本图 L1 为 470 µH，位于 VIN 和 VS 之间。对照 [BUCK 主电路](../../schematics/main/buck.svg)，可以看到降压时电感在 VS 的输出侧，升压时在 VS 的输入侧。
+
+| 开关状态 | 沿图追踪电流 |
+| --- | --- |
+| LO 驱动 Q2 开通，Q3 关断 | VIN → L1 → VS → Q2 → GND，电感电流上升 |
+| Q2 关断，正向电流在死区续流 | VS 上升，电流经过 Q3 的体二极管流向 VOUT |
+| HO 驱动 Q3 开通，Q2 关断 | VIN → L1 → VS → Q3 沟道 → VOUT，向输出电容和负载送电 |
+
+两只管都是 IRF540N。Q3 的栅极串 R16（10 Ω），R17（10 kΩ）拉到 VS。Q2 的栅极串 R18（10 Ω），R19（10 kΩ）拉到 GND。D6、D7 与栅极电阻并联，为关断放电提供路径。**它们不承担主回路的升压整流电流。** CN4 的 `I+` 经图外分流器回到 GND。
+
+**与下面算例对照**　Q2 对应 QL，Q3 对应 QH，VS 对应 SW。按下文假定的 12 V → 24 V、100 kHz、D = 0.5，图中 470 µH 对应理想纹波约 **0.128 A 峰峰值**。后面的 68 µH 用于演示另一种电感取值。
+
+---
+
 本章采用**两只 N 沟道 MOSFET 组成的同步 Boost**。下管 QL 控制电感储能，上管 QH 负责同步整流。图中紧靠每只 MOSFET 的二极管符号表示它自身的体二极管。
 
 ## 一个周期内发生了什么
