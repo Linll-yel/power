@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="598" viewBox="0 0 1000 598" role="img" aria-label="双向电流采样，电感侧接 INA240A1 的 IN+，低压端接 IN−，滤波后送入 PA0">
+<title>双向电流采样，电感侧接 INA240A1 的 IN+，低压端接 IN−，滤波后送入 PA0</title>
+<rect width="1000" height="598" fill="white"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<path d="M61 107H910" stroke="#00796b" stroke-width="3.4" fill="none"/>
+<circle cx="61" cy="107" r="6.5" fill="white" stroke="#b45309" stroke-width="3.5"/>
+<text x="61" y="76.8" font-size="25" font-weight="600" fill="#b45309" text-anchor="middle">SW</text>
+<circle cx="910" cy="107" r="6.5" fill="white" stroke="#00796b" stroke-width="3.5"/>
+<text x="910" y="76.8" font-size="25" font-weight="600" fill="#00796b" text-anchor="middle">VL</text>
+<rect x="126" y="102" width="118" height="10" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M125 107a15 18 0 0 1 30 0a15 18 0 0 1 30 0a15 18 0 0 1 30 0a15 18 0 0 1 30 0" stroke="#15314b" stroke-width="3.8" fill="none"/>
+<text x="185" y="159.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="middle">L</text>
+<rect x="371" y="94" width="80" height="26" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
+<text x="411" y="158.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="middle">Rs   5 mΩ</text>
+<path d="M331 58H483" stroke="#00796b" stroke-width="3" fill="none"/>
+<path d="M491 58l-14 -6v12Z" stroke="#00796b" stroke-width="1.5" fill="#00796b"/>
+<text x="411" y="33.7" font-size="22" font-weight="600" fill="#00796b" text-anchor="middle">iL</text>
+<path d="M316 107V222 M506 107V222" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<circle cx="316" cy="107" r="6" fill="#00796b"/>
+<circle cx="506" cy="107" r="6" fill="#00796b"/>
+<rect x="190" y="222" width="430" height="220" rx="9" fill="#f4f8fc" stroke="#15314b" stroke-width="3"/>
+<text x="316" y="261.1" font-size="23" font-weight="600" fill="#15314b" text-anchor="middle">IN+</text>
+<text x="506" y="261.1" font-size="23" font-weight="600" fill="#15314b" text-anchor="middle">IN−</text>
+<text x="375" y="340.2" font-size="32" font-weight="600" fill="#15314b" text-anchor="middle">INA240A1</text>
+<text x="574" y="337.7" font-size="22" font-weight="600" fill="#215cbb" text-anchor="middle">OUT</text>
+<text x="251" y="417.4" font-size="21" font-weight="600" fill="#51667b" text-anchor="middle">VS</text>
+<text x="351" y="417.4" font-size="21" font-weight="600" fill="#51667b" text-anchor="middle">REF2</text>
+<text x="464" y="417.4" font-size="21" font-weight="600" fill="#51667b" text-anchor="middle">REF1</text>
+<text x="561" y="417.4" font-size="21" font-weight="600" fill="#51667b" text-anchor="middle">GND</text>
+<path d="M251 442V495H351V442" stroke="#00796b" stroke-width="3.4" fill="none"/>
+<path d="M301 495V526" stroke="#00796b" stroke-width="3.4" fill="none"/>
+<circle cx="301" cy="495" r="6" fill="#00796b"/>
+<circle cx="301" cy="526" r="6.5" fill="white" stroke="#00796b" stroke-width="3.5"/>
+<text x="301" y="568.0" font-size="23" font-weight="600" fill="#00796b" text-anchor="middle">3.3 V</text>
+<path d="M464 442V495H561V442" stroke="#51667b" stroke-width="3.4" fill="none"/>
+<circle cx="512" cy="495" r="6" fill="#51667b"/>
+<path d="M512 495v15m-21 0h42m-35 8h28m-21 8h14" stroke="#51667b" stroke-width="3" fill="none"/>
+<text x="512" y="557.7" font-size="22" font-weight="600" fill="#51667b" text-anchor="middle">VSSA</text>
+<path d="M620 330H845" stroke="#215cbb" stroke-width="3.4" fill="none"/>
+<rect x="652" y="317" width="80" height="26" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
+<text x="692" y="297.1" font-size="23" font-weight="600" fill="#15314b" text-anchor="middle">47 Ω</text>
+<path d="M784 330V495" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<circle cx="784" cy="330" r="6" fill="#215cbb"/>
+<rect x="777" y="404" width="14" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M759 404h50m-50 16h50" stroke="#15314b" stroke-width="4" fill="none"/>
+<text x="828" y="420.1" font-size="23" font-weight="600" fill="#15314b" text-anchor="start">1 nF</text>
+<path d="M784 495v15m-21 0h42m-35 8h28m-21 8h14" stroke="#51667b" stroke-width="3" fill="none"/>
+<text x="784" y="557.7" font-size="22" font-weight="600" fill="#51667b" text-anchor="middle">VSSA</text>
+<rect x="845" y="271" width="144" height="118" rx="9" fill="#f4f8fc" stroke="#15314b" stroke-width="3"/>
+<text x="917" y="319.1" font-size="26" font-weight="600" fill="#215cbb" text-anchor="middle">PA0</text>
+<text x="917" y="361.1" font-size="23" font-weight="500" fill="#51667b" text-anchor="middle">ADC1_IN1</text>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="498" viewBox="0 0 1000 498" role="img" aria-label="PA0 单通道 ADC 实验接线，电位器可调电压或两只电阻产生固定中点电压，两种接法任选其一">
+<title>PA0 单通道 ADC 实验接线，电位器可调电压或两只电阻产生固定中点电压，两种接法任选其一</title>
+<rect width="1000" height="498" fill="white"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="251" y="52.8" font-size="28" font-weight="600" fill="#15314b" text-anchor="middle">电位器调压</text>
+<text x="749" y="52.8" font-size="28" font-weight="600" fill="#15314b" text-anchor="middle">两只电阻分压</text>
+<path d="M500 32V462" stroke="#d7e1e9" stroke-width="2" fill="none"/>
+<path d="M180 130V391" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<circle cx="180" cy="130" r="6.5" fill="white" stroke="#00796b" stroke-width="3.5"/>
+<text x="180" y="106.4" font-size="24" font-weight="600" fill="#00796b" text-anchor="middle">3.3 V</text>
+<path d="M180 391v15m-21 0h42m-35 8h28m-21 8h14" stroke="#51667b" stroke-width="3" fill="none"/>
+<text x="180" y="453.7" font-size="22" font-weight="600" fill="#51667b" text-anchor="middle">GND</text>
+<path d="M683 130V391" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<circle cx="683" cy="130" r="6.5" fill="white" stroke="#00796b" stroke-width="3.5"/>
+<text x="683" y="106.4" font-size="24" font-weight="600" fill="#00796b" text-anchor="middle">3.3 V</text>
+<path d="M683 391v15m-21 0h42m-35 8h28m-21 8h14" stroke="#51667b" stroke-width="3" fill="none"/>
+<text x="683" y="453.7" font-size="22" font-weight="600" fill="#51667b" text-anchor="middle">GND</text>
+<rect x="166" y="195" width="28" height="132" rx="2" fill="#ffffff" stroke="#15314b" stroke-width="3.5"/>
+<text x="139" y="250.1" font-size="23" font-weight="600" fill="#15314b" text-anchor="end">10 kΩ</text>
+<text x="139" y="288.1" font-size="23" font-weight="500" fill="#51667b" text-anchor="end">电位器</text>
+<path d="M397 261H203" stroke="#215cbb" stroke-width="3" fill="none"/>
+<path d="M195 261l14 -6v12Z" stroke="#215cbb" stroke-width="1.5" fill="#215cbb"/>
+<circle cx="397" cy="261" r="6.5" fill="white" stroke="#215cbb" stroke-width="3.5"/>
+<text x="397" y="233.8" font-size="25" font-weight="600" fill="#215cbb" text-anchor="middle">PA0</text>
+<text x="295" y="306.1" font-size="23" font-weight="500" fill="#51667b" text-anchor="middle">滑动端</text>
+<rect x="670" y="155" width="26" height="80" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
+<rect x="670" y="286" width="26" height="80" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
+<text x="648" y="203.1" font-size="23" font-weight="600" fill="#15314b" text-anchor="end">10 kΩ</text>
+<text x="648" y="334.1" font-size="23" font-weight="600" fill="#15314b" text-anchor="end">10 kΩ</text>
+<path d="M683 261H899" stroke="#215cbb" stroke-width="3.4" fill="none"/>
+<circle cx="683" cy="261" r="6" fill="#215cbb"/>
+<circle cx="899" cy="261" r="6.5" fill="white" stroke="#215cbb" stroke-width="3.5"/>
+<text x="899" y="233.8" font-size="25" font-weight="600" fill="#215cbb" text-anchor="middle">PA0</text>
+<text x="795" y="308.1" font-size="23" font-weight="500" fill="#51667b" text-anchor="middle">约 1.65 V</text>
+</g>
+</svg>

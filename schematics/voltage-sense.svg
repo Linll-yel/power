@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="404" viewBox="0 0 1000 404" role="img" aria-label="母线电压分压采样，两只 10 kΩ 串联，2 kΩ 与 1 nF 并联后接 VSSA">
+<title>母线电压分压采样，两只 10 kΩ 串联，2 kΩ 与 1 nF 并联后接 VSSA</title>
+<rect width="1000" height="404" fill="white"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<path d="M70 109H534" stroke="#00796b" stroke-width="3.4" fill="none"/>
+<circle cx="70" cy="109" r="6.5" fill="white" stroke="#00796b" stroke-width="3.5"/>
+<text x="70" y="74.8" font-size="25" font-weight="600" fill="#00796b" text-anchor="middle">VH</text>
+<text x="70" y="158.1" font-size="23" font-weight="500" fill="#51667b" text-anchor="middle">0～32 V</text>
+<rect x="174" y="96" width="80" height="26" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
+<rect x="342" y="96" width="80" height="26" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
+<text x="214" y="74.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="middle">10 kΩ</text>
+<text x="382" y="74.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="middle">10 kΩ</text>
+<path d="M534 109H809" stroke="#215cbb" stroke-width="3.4" fill="none"/>
+<path d="M534 109V298H700V109" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<circle cx="534" cy="109" r="6" fill="#215cbb"/>
+<circle cx="700" cy="109" r="6" fill="#215cbb"/>
+<rect x="521" y="161" width="26" height="80" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
+<rect x="693" y="193" width="14" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M675 193h50m-50 16h50" stroke="#15314b" stroke-width="4" fill="none"/>
+<text x="497" y="209.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="end">2 kΩ</text>
+<text x="740" y="209.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="start">1 nF</text>
+<path d="M617 298v15m-21 0h42m-35 8h28m-21 8h14" stroke="#51667b" stroke-width="3" fill="none"/>
+<text x="617" y="360.7" font-size="22" font-weight="600" fill="#51667b" text-anchor="middle">VSSA</text>
+<circle cx="617" cy="298" r="6" fill="#15314b"/>
+<rect x="809" y="48" width="169" height="122" rx="9" fill="#f4f8fc" stroke="#15314b" stroke-width="3"/>
+<text x="894" y="96.5" font-size="27" font-weight="600" fill="#215cbb" text-anchor="middle">PA1</text>
+<text x="894" y="139.1" font-size="23" font-weight="500" fill="#51667b" text-anchor="middle">ADC1_IN2</text>
+<text x="624" y="73.8" font-size="25" font-weight="600" fill="#215cbb" text-anchor="middle">VH / 11</text>
+</g>
+</svg>

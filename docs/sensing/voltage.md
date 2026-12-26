@@ -6,11 +6,7 @@
 
 ## 先选比例，再选阻值
 
-```text
-VH ── 10 kΩ ── 10 kΩ ──●──── PA1 / ADC1_IN2
-                       ├── 2 kΩ ── VSSA
-                       └── 1 nF ── VSSA
-```
+![母线电压分压采样，两只 10 kΩ 串联，2 kΩ 与 1 nF 并联后接 VSSA](../../schematics/voltage-sense.svg)
 
 上臂为 R上，下臂为 R下。先忽略 ADC 输入电流。两臂电流相同，下臂电压就是 ADC 输入电压。
 

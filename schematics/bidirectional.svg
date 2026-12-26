@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="556" viewBox="0 0 1000 556" role="img" aria-label="双向 DC-DC 半桥，电感电流正方向从 SW 经 L 和 Rs 流向低压端 VL">
+<title>双向 DC-DC 半桥，电感电流正方向从 SW 经 L 和 Rs 流向低压端 VL</title>
+<rect width="1000" height="556" fill="white"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<path d="M72 68H342V462H845V265H342 M132 68V462H342" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<path d="M72 68H342 M342 265H935" stroke="#00796b" stroke-width="3.4" fill="none"/>
+<circle cx="72" cy="68" r="6.5" fill="white" stroke="#00796b" stroke-width="3.5"/>
+<text x="70" y="41.4" font-size="24" font-weight="600" fill="#00796b" text-anchor="start">VH = 24 V</text>
+<rect x="125" y="257" width="14" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M107 257h50m-50 16h50" stroke="#15314b" stroke-width="4" fill="none"/>
+<text x="87" y="273.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="end">CH</text>
+<circle cx="132" cy="68" r="6" fill="#00796b"/>
+<circle cx="132" cy="462" r="6" fill="#15314b"/>
+<g transform="translate(342 166)">
+<rect x="-5" y="-46" width="10" height="92" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M0 -58V-24H-24 M0 58V24H-24 M0 24V0H-24 M-24 -32v16 M-24 -8v16 M-24 16v16 M-34 -24v48 M-34 0H-70" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<path d="M-21 0l12 -5v10Z" stroke="#15314b" stroke-width="1.6" fill="#15314b"/>
+<path d="M0 -45H30V-12 M30 12V45H0" stroke="#15314b" stroke-width="2.9" fill="none"/>
+<path d="M30 -12l-12 24h24Z" stroke="#15314b" stroke-width="2" fill="#15314b"/>
+<path d="M17 -12H43" stroke="#15314b" stroke-width="3.5" fill="none"/>
+<circle cx="0" cy="-45" r="4" fill="#15314b"/>
+<circle cx="0" cy="45" r="4" fill="#15314b"/>
+<circle cx="0" cy="24" r="4" fill="#15314b"/>
+</g>
+<circle cx="272" cy="166" r="6.5" fill="white" stroke="#215cbb" stroke-width="3.5"/>
+<text x="253" y="174.8" font-size="25" font-weight="600" fill="#215cbb" text-anchor="end">QH</text>
+<g transform="translate(342 364)">
+<rect x="-5" y="-46" width="10" height="92" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M0 -58V-24H-24 M0 58V24H-24 M0 24V0H-24 M-24 -32v16 M-24 -8v16 M-24 16v16 M-34 -24v48 M-34 0H-70" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<path d="M-21 0l12 -5v10Z" stroke="#15314b" stroke-width="1.6" fill="#15314b"/>
+<path d="M0 -45H30V-12 M30 12V45H0" stroke="#15314b" stroke-width="2.9" fill="none"/>
+<path d="M30 -12l-12 24h24Z" stroke="#15314b" stroke-width="2" fill="#15314b"/>
+<path d="M17 -12H43" stroke="#15314b" stroke-width="3.5" fill="none"/>
+<circle cx="0" cy="-45" r="4" fill="#15314b"/>
+<circle cx="0" cy="45" r="4" fill="#15314b"/>
+<circle cx="0" cy="24" r="4" fill="#15314b"/>
+</g>
+<circle cx="272" cy="364" r="6.5" fill="white" stroke="#215cbb" stroke-width="3.5"/>
+<text x="253" y="372.8" font-size="25" font-weight="600" fill="#215cbb" text-anchor="end">QL</text>
+<circle cx="342" cy="265" r="7" fill="#b45309"/>
+<text x="360" y="248.4" font-size="24" font-weight="600" fill="#b45309" text-anchor="start">SW</text>
+<rect x="445" y="260" width="118" height="10" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M444 265a15 18 0 0 1 30 0a15 18 0 0 1 30 0a15 18 0 0 1 30 0a15 18 0 0 1 30 0" stroke="#15314b" stroke-width="3.8" fill="none"/>
+<text x="504" y="313.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="middle">L   68 µH</text>
+<rect x="652" y="252" width="80" height="26" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
+<text x="692" y="313.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="middle">Rs   5 mΩ</text>
+<path d="M479 190H709" stroke="#00796b" stroke-width="3" fill="none"/>
+<path d="M717 190l-14 -6v12Z" stroke="#00796b" stroke-width="1.5" fill="#00796b"/>
+<text x="598" y="163.8" font-size="25" font-weight="600" fill="#00796b" text-anchor="middle">iL 正方向</text>
+<rect x="838" y="356" width="14" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M820 356h50m-50 16h50" stroke="#15314b" stroke-width="4" fill="none"/>
+<text x="886" y="372.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="start">CL</text>
+<circle cx="845" cy="265" r="6" fill="#00796b"/>
+<circle cx="935" cy="265" r="6.5" fill="white" stroke="#00796b" stroke-width="3.5"/>
+<text x="942" y="236.4" font-size="24" font-weight="600" fill="#00796b" text-anchor="end">VL = 12 V</text>
+<path d="M342 462v15m-21 0h42m-35 8h28m-21 8h14" stroke="#51667b" stroke-width="3" fill="none"/>
+<text x="342" y="524.7" font-size="22" font-weight="600" fill="#51667b" text-anchor="middle">GND</text>
+<circle cx="342" cy="462" r="6" fill="#15314b"/>
+</g>
+</svg>

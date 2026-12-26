@@ -6,14 +6,7 @@
 
 ## 从 PWM 到栅极
 
-```text
-                          VBUS
-                            │
-TIM1_CH1  ── HIN    HO ─ RgH ─ G(QH)
-                            S ─── SW ── L
-TIM1_CH1N ── LIN    LO ─ RgL ─ G(QL)
-                            S ─── COM
-```
+![半桥驱动器接线，HO 与 LO 经栅极电阻驱动 QH 和 QL，浮动参考 HS 接 SW](../../schematics/half-bridge.svg)
 
 QH 漏极接 VBUS，QL 漏极接 SW。驱动器浮动端 HS 接 SW，COM 回到下管源极。每只管的 G 与自己的 S 之间另接下拉电阻。图中假定驱动器接受两路独立、有效高的输入，实际需查逻辑门限、使能极性、互锁和欠压锁定。
 

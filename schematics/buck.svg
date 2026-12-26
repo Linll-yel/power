@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="548" viewBox="0 0 1000 548" role="img" aria-label="同步 Buck 降压电路，上管 QH 和下管 QL 的中点经电感连接负载">
+<title>同步 Buck 降压电路，上管 QH 和下管 QL 的中点经电感连接负载</title>
+<rect width="1000" height="548" fill="white"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<path d="M65 62H274V452H875V256H274 M680 256V452" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<path d="M65 62H274" stroke="#00796b" stroke-width="3.4" fill="none"/>
+<circle cx="65" cy="62" r="6.5" fill="white" stroke="#215cbb" stroke-width="3.5"/>
+<text x="65" y="38.4" font-size="24" font-weight="600" fill="#215cbb" text-anchor="middle">Vin</text>
+<text x="65" y="107.7" font-size="22" font-weight="600" fill="#51667b" text-anchor="middle">24 V</text>
+<g transform="translate(274 158)">
+<rect x="-5" y="-46" width="10" height="92" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M0 -58V-24H-24 M0 58V24H-24 M0 24V0H-24 M-24 -32v16 M-24 -8v16 M-24 16v16 M-34 -24v48 M-34 0H-70" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<path d="M-21 0l12 -5v10Z" stroke="#15314b" stroke-width="1.6" fill="#15314b"/>
+<path d="M0 -45H30V-12 M30 12V45H0" stroke="#15314b" stroke-width="2.9" fill="none"/>
+<path d="M30 -12l-12 24h24Z" stroke="#15314b" stroke-width="2" fill="#15314b"/>
+<path d="M17 -12H43" stroke="#15314b" stroke-width="3.5" fill="none"/>
+<circle cx="0" cy="-45" r="4" fill="#15314b"/>
+<circle cx="0" cy="45" r="4" fill="#15314b"/>
+<circle cx="0" cy="24" r="4" fill="#15314b"/>
+</g>
+<circle cx="204" cy="158" r="6.5" fill="white" stroke="#215cbb" stroke-width="3.5"/>
+<text x="185" y="166.8" font-size="25" font-weight="600" fill="#215cbb" text-anchor="end">QH</text>
+<g transform="translate(274 354)">
+<rect x="-5" y="-46" width="10" height="92" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M0 -58V-24H-24 M0 58V24H-24 M0 24V0H-24 M-24 -32v16 M-24 -8v16 M-24 16v16 M-34 -24v48 M-34 0H-70" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<path d="M-21 0l12 -5v10Z" stroke="#15314b" stroke-width="1.6" fill="#15314b"/>
+<path d="M0 -45H30V-12 M30 12V45H0" stroke="#15314b" stroke-width="2.9" fill="none"/>
+<path d="M30 -12l-12 24h24Z" stroke="#15314b" stroke-width="2" fill="#15314b"/>
+<path d="M17 -12H43" stroke="#15314b" stroke-width="3.5" fill="none"/>
+<circle cx="0" cy="-45" r="4" fill="#15314b"/>
+<circle cx="0" cy="45" r="4" fill="#15314b"/>
+<circle cx="0" cy="24" r="4" fill="#15314b"/>
+</g>
+<circle cx="204" cy="354" r="6.5" fill="white" stroke="#215cbb" stroke-width="3.5"/>
+<text x="185" y="362.8" font-size="25" font-weight="600" fill="#215cbb" text-anchor="end">QL</text>
+<path d="M274 256H930" stroke="#00796b" stroke-width="3.4" fill="none"/>
+<circle cx="274" cy="256" r="7" fill="#b45309"/>
+<text x="292" y="239.4" font-size="24" font-weight="600" fill="#b45309" text-anchor="start">SW</text>
+<rect x="407" y="251" width="118" height="10" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M406 256a15 18 0 0 1 30 0a15 18 0 0 1 30 0a15 18 0 0 1 30 0a15 18 0 0 1 30 0" stroke="#15314b" stroke-width="3.8" fill="none"/>
+<text x="466" y="302.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="middle">L   68 µH</text>
+<path d="M420 196H504" stroke="#00796b" stroke-width="3" fill="none"/>
+<path d="M512 196l-14 -6v12Z" stroke="#00796b" stroke-width="1.5" fill="#00796b"/>
+<text x="466" y="171.7" font-size="22" font-weight="600" fill="#00796b" text-anchor="middle">iL</text>
+<rect x="673" y="346" width="14" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M655 346h50m-50 16h50" stroke="#15314b" stroke-width="4" fill="none"/>
+<text x="642" y="362.4" font-size="24" font-weight="600" fill="#15314b" text-anchor="end">Cout</text>
+<rect x="862" y="314" width="26" height="80" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
+<text x="909" y="362.4" font-size="24" font-weight="600" fill="#15314b" text-anchor="start">负载</text>
+<circle cx="680" cy="256" r="6" fill="#00796b"/>
+<circle cx="875" cy="256" r="6" fill="#00796b"/>
+<circle cx="930" cy="256" r="6.5" fill="white" stroke="#215cbb" stroke-width="3.5"/>
+<text x="930" y="232.4" font-size="24" font-weight="600" fill="#215cbb" text-anchor="middle">Vout</text>
+<text x="930" y="301.7" font-size="22" font-weight="600" fill="#51667b" text-anchor="middle">12 V</text>
+<path d="M680 452v15m-21 0h42m-35 8h28m-21 8h14" stroke="#51667b" stroke-width="3" fill="none"/>
+<text x="680" y="514.7" font-size="22" font-weight="600" fill="#51667b" text-anchor="middle">GND</text>
+<circle cx="680" cy="452" r="6" fill="#15314b"/>
+</g>
+</svg>

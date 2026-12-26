@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="454" viewBox="0 0 1000 454" role="img" aria-label="TPS54202 反馈网络，C18 与 R11 并联，R12 接 GND_3">
+<title>TPS54202 反馈网络，C18 与 R11 并联，R12 接 GND_3</title>
+<rect width="1000" height="454" fill="white"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<path d="M72 188H904 M350 188V85H660V337" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<path d="M72 188H350V85H660" stroke="#00796b" stroke-width="3.4" fill="none"/>
+<circle cx="72" cy="188" r="6.5" fill="white" stroke="#00796b" stroke-width="3.5"/>
+<text x="72" y="156.8" font-size="25" font-weight="600" fill="#00796b" text-anchor="middle">Vout</text>
+<text x="72" y="233.7" font-size="22" font-weight="600" fill="#51667b" text-anchor="middle">5 V</text>
+<rect x="181" y="175" width="80" height="26" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
+<text x="221" y="156.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="middle">R10</text>
+<text x="221" y="237.1" font-size="23" font-weight="500" fill="#15314b" text-anchor="middle">49.9 Ω</text>
+<rect x="463" y="175" width="80" height="26" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
+<text x="503" y="157.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="middle">R11</text>
+<text x="503" y="237.1" font-size="23" font-weight="500" fill="#15314b" text-anchor="middle">100 kΩ</text>
+<rect x="495" y="78" width="16" height="14" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M495 60v50m16 -50v50" stroke="#15314b" stroke-width="4" fill="none"/>
+<text x="503" y="42.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="middle">C18   75 pF</text>
+<circle cx="350" cy="188" r="6" fill="#00796b"/>
+<circle cx="660" cy="188" r="6" fill="#15314b"/>
+<path d="M660 188H904" stroke="#215cbb" stroke-width="3.4" fill="none"/>
+<circle cx="660" cy="188" r="6" fill="#215cbb"/>
+<circle cx="904" cy="188" r="6.5" fill="white" stroke="#215cbb" stroke-width="3.5"/>
+<text x="904" y="156.8" font-size="25" font-weight="600" fill="#215cbb" text-anchor="middle">FB</text>
+<text x="904" y="236.1" font-size="23" font-weight="500" fill="#51667b" text-anchor="middle">U3 反馈端</text>
+<rect x="647" y="234" width="26" height="80" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
+<text x="700" y="264.4" font-size="24" font-weight="600" fill="#15314b" text-anchor="start">R12</text>
+<text x="700" y="300.1" font-size="23" font-weight="500" fill="#51667b" text-anchor="start">13.3 kΩ</text>
+<path d="M660 337v15m-21 0h42m-35 8h28m-21 8h14" stroke="#51667b" stroke-width="3" fill="none"/>
+<text x="660" y="399.7" font-size="22" font-weight="600" fill="#51667b" text-anchor="middle">GND_3</text>
+</g>
+</svg>

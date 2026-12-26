@@ -6,13 +6,7 @@
 
 ## 一个周期内发生了什么
 
-```text
-Vin ── L ──● SW ──|>|──● Vout
-           │       D1   ├── Cout ── GND
-           QL           └── 负载 ── GND
-           │
-          GND
-```
+![Boost 升压电路，输入经电感和 D1 通向输出，下管 QL 控制 SW 节点](../../schematics/boost.svg)
 
 本章 D 是**下管 QL** 的占空比，电感电流正方向取 Vin → SW。先按理想器件、稳态连续电流计算。
 

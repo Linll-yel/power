@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="714" viewBox="0 0 1000 714" role="img" aria-label="半桥驱动器接线，HO 与 LO 经栅极电阻驱动 QH 和 QL，浮动参考 HS 接 SW">
+<title>半桥驱动器接线，HO 与 LO 经栅极电阻驱动 QH 和 QL，浮动参考 HS 接 SW</title>
+<rect width="1000" height="714" fill="white"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<rect x="197" y="83" width="204" height="566" rx="9" fill="#f4f8fc" stroke="#15314b" stroke-width="3"/>
+<text x="285" y="328.8" font-size="28" font-weight="600" fill="#15314b" text-anchor="middle">半桥</text>
+<text x="285" y="371.8" font-size="28" font-weight="600" fill="#15314b" text-anchor="middle">驱动器</text>
+<path d="M39 200H197" stroke="#215cbb" stroke-width="3.4" fill="none"/>
+<circle cx="39" cy="200" r="6.5" fill="white" stroke="#215cbb" stroke-width="3.5"/>
+<text x="36" y="175.1" font-size="23" font-weight="600" fill="#215cbb" text-anchor="start">TIM1_CH1</text>
+<text x="222" y="208.1" font-size="23" font-weight="600" fill="#15314b" text-anchor="start">HIN</text>
+<text x="377" y="208.1" font-size="23" font-weight="600" fill="#15314b" text-anchor="end">HO</text>
+<path d="M401 200H730" stroke="#215cbb" stroke-width="3.4" fill="none"/>
+<rect x="532" y="187" width="80" height="26" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
+<text x="572" y="175.1" font-size="23" font-weight="600" fill="#215cbb" text-anchor="middle">RgH</text>
+<path d="M667 200v140" stroke="#51667b" stroke-width="3.4" fill="none"/>
+<circle cx="667" cy="200" r="6" fill="#215cbb"/>
+<rect x="654" y="230" width="26" height="80" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
+<text x="634" y="296.4" font-size="21" font-weight="600" fill="#51667b" text-anchor="end">10 kΩ</text>
+<path d="M39 480H197" stroke="#215cbb" stroke-width="3.4" fill="none"/>
+<circle cx="39" cy="480" r="6.5" fill="white" stroke="#215cbb" stroke-width="3.5"/>
+<text x="36" y="455.1" font-size="23" font-weight="600" fill="#215cbb" text-anchor="start">TIM1_CH1N</text>
+<text x="222" y="488.1" font-size="23" font-weight="600" fill="#15314b" text-anchor="start">LIN</text>
+<text x="377" y="488.1" font-size="23" font-weight="600" fill="#15314b" text-anchor="end">LO</text>
+<path d="M401 480H730" stroke="#215cbb" stroke-width="3.4" fill="none"/>
+<rect x="532" y="467" width="80" height="26" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
+<text x="572" y="455.1" font-size="23" font-weight="600" fill="#215cbb" text-anchor="middle">RgL</text>
+<path d="M667 480v140" stroke="#51667b" stroke-width="3.4" fill="none"/>
+<circle cx="667" cy="480" r="6" fill="#215cbb"/>
+<rect x="654" y="510" width="26" height="80" rx="1.5" fill="#ffffff" stroke="#15314b" stroke-width="3.3"/>
+<text x="634" y="576.4" font-size="21" font-weight="600" fill="#51667b" text-anchor="end">10 kΩ</text>
+<path d="M800 76V620H401 M401 340H800" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<path d="M800 340H974" stroke="#00796b" stroke-width="3.4" fill="none"/>
+<rect x="836" y="335" width="118" height="10" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M835 340a15 18 0 0 1 30 0a15 18 0 0 1 30 0a15 18 0 0 1 30 0a15 18 0 0 1 30 0" stroke="#15314b" stroke-width="3.8" fill="none"/>
+<circle cx="974" cy="340" r="6.5" fill="white" stroke="#00796b" stroke-width="3.5"/>
+<text x="895" y="387.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="middle">L</text>
+<g transform="translate(800 200)">
+<rect x="-5" y="-46" width="10" height="92" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M0 -58V-24H-24 M0 58V24H-24 M0 24V0H-24 M-24 -32v16 M-24 -8v16 M-24 16v16 M-34 -24v48 M-34 0H-70" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<path d="M-21 0l12 -5v10Z" stroke="#15314b" stroke-width="1.6" fill="#15314b"/>
+<path d="M0 -45H30V-12 M30 12V45H0" stroke="#15314b" stroke-width="2.9" fill="none"/>
+<path d="M30 -12l-12 24h24Z" stroke="#15314b" stroke-width="2" fill="#15314b"/>
+<path d="M17 -12H43" stroke="#15314b" stroke-width="3.5" fill="none"/>
+<circle cx="0" cy="-45" r="4" fill="#15314b"/>
+<circle cx="0" cy="45" r="4" fill="#15314b"/>
+<circle cx="0" cy="24" r="4" fill="#15314b"/>
+</g>
+<g transform="translate(800 480)">
+<rect x="-5" y="-46" width="10" height="92" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M0 -58V-24H-24 M0 58V24H-24 M0 24V0H-24 M-24 -32v16 M-24 -8v16 M-24 16v16 M-34 -24v48 M-34 0H-70" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<path d="M-21 0l12 -5v10Z" stroke="#15314b" stroke-width="1.6" fill="#15314b"/>
+<path d="M0 -45H30V-12 M30 12V45H0" stroke="#15314b" stroke-width="2.9" fill="none"/>
+<path d="M30 -12l-12 24h24Z" stroke="#15314b" stroke-width="2" fill="#15314b"/>
+<path d="M17 -12H43" stroke="#15314b" stroke-width="3.5" fill="none"/>
+<circle cx="0" cy="-45" r="4" fill="#15314b"/>
+<circle cx="0" cy="45" r="4" fill="#15314b"/>
+<circle cx="0" cy="24" r="4" fill="#15314b"/>
+</g>
+<text x="871" y="208.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="start">QH</text>
+<text x="871" y="488.8" font-size="25" font-weight="600" fill="#15314b" text-anchor="start">QL</text>
+<circle cx="800" cy="76" r="6.5" fill="white" stroke="#00796b" stroke-width="3.5"/>
+<text x="800" y="48.8" font-size="25" font-weight="600" fill="#00796b" text-anchor="middle">VBUS</text>
+<circle cx="667" cy="340" r="6" fill="#15314b"/>
+<circle cx="667" cy="620" r="6" fill="#15314b"/>
+<circle cx="800" cy="340" r="7" fill="#b45309"/>
+<text x="822" y="309.4" font-size="24" font-weight="600" fill="#b45309" text-anchor="start">SW</text>
+<text x="378" y="348.1" font-size="23" font-weight="600" fill="#15314b" text-anchor="end">HS</text>
+<text x="378" y="628.0" font-size="23" font-weight="600" fill="#15314b" text-anchor="end">COM</text>
+<path d="M800 620v15m-21 0h42m-35 8h28m-21 8h14" stroke="#51667b" stroke-width="3" fill="none"/>
+<text x="800" y="682.7" font-size="22" font-weight="600" fill="#51667b" text-anchor="middle">COM</text>
+<text x="222" y="126.0" font-size="23" font-weight="600" fill="#15314b" text-anchor="start">VDD</text>
+<text x="377" y="126.0" font-size="23" font-weight="600" fill="#15314b" text-anchor="end">HB</text>
+<path d="M45 118H197 M127 118V39H465V118H401" stroke="#00796b" stroke-width="3.4" fill="none"/>
+<circle cx="127" cy="118" r="6" fill="#00796b"/>
+<circle cx="45" cy="118" r="6.5" fill="white" stroke="#00796b" stroke-width="3.5"/>
+<text x="36" y="90.3" font-size="21" font-weight="600" fill="#00796b" text-anchor="start">驱动电源</text>
+<rect x="283" y="35" width="34" height="8" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M283 19v40l34 -20Z" stroke="#15314b" stroke-width="3" fill="#15314b"/>
+<path d="M317 18v42" stroke="#15314b" stroke-width="4" fill="none"/>
+<text x="342" y="70.3" font-size="21" font-weight="600" fill="#15314b" text-anchor="start">Dboot</text>
+<path d="M465 118V189a11 11 0 0 1 0 22V340" stroke="#15314b" stroke-width="3.4" fill="none"/>
+<rect x="458" y="260" width="14" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M440 260h50m-50 16h50" stroke="#15314b" stroke-width="4" fill="none"/>
+<circle cx="465" cy="118" r="6" fill="#15314b"/>
+<circle cx="465" cy="340" r="6" fill="#15314b"/>
+<text x="503" y="256.4" font-size="21" font-weight="600" fill="#15314b" text-anchor="start">Cboot</text>
+</g>
+</svg>
